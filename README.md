@@ -22,28 +22,26 @@ Weights are initial design choices, not statistically estimated coefficients. Th
 
 ## Quick start
 
-```bash
-python -m venv .venv
-# Windows: .venv\\Scripts\\activate
-pip install -r requirements.txt
-python src/oci_analysis.py --input data/raw/sample_tasks_synthetic.csv --output data/processed --as-of 2026-06-30
-streamlit run dashboard/app.py
-```
+    python -m venv .venv
+    # Windows: .venv\Scripts\activate
+    pip install -r requirements.txt
+    python src/oci_analysis.py --input data/raw/sample_tasks_synthetic.csv --output data/processed --as-of 2026-12-12
+    streamlit run dashboard/app.py
 
 ## Score calculation
 
-`OCI = 100 × (0.30D + 0.20A + 0.20W + 0.20M + 0.10C)`
+OCI = 100 × (0.30D + 0.20A + 0.20W + 0.20M + 0.10C)
 
 Each component is normalised to 0–1. The working bands are 0–30 (lower observed friction), 31–60 (watch list), and 61–100 (elevated friction). These are exploratory prompts, not industry benchmarks or employee ratings.
 
 ## Repository map
 
-- `data/raw/` — synthetic demonstration task data
-- `src/` — data cleaning, metric calculation and OCI score
-- `dashboard/` — Streamlit dashboard
-- `docs/` — methodology, case study, dictionary and Power BI handoff
-- `reports/` — interpretation and prototype run notes
-- `tests/` — basic calculation tests
+- data/raw/ — synthetic demonstration task data
+- src/ — data cleaning, metric calculation and OCI score
+- dashboard/ — Streamlit dashboard
+- docs/ — methodology, case study, dictionary and Power BI handoff
+- reports/ — interpretation and prototype run notes
+- tests/ — basic calculation tests
 
 ## Limitations
 

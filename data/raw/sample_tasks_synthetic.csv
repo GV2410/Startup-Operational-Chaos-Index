@@ -1,0 +1,61 @@
+task_id,assigned_to,team,project,task_created_date,task_due_date,task_completed_date,status,last_update_date,priority
+T0001,Meera,Growth,Support workflow,2026-10-26,2026-10-31,2026-11-09,Completed,2026-11-09,High
+T0002,Kabir,Operations,Support workflow,2026-11-30,2026-12-04,2026-12-09,Completed,2026-12-09,Medium
+T0003,Ananya,Customer Success,Customer onboarding,2026-09-17,2026-09-23,2026-09-19,Completed,2026-09-19,Low
+T0004,Ishaan,Product,Support workflow,2026-09-17,2026-09-19,2026-09-19,Completed,2026-09-19,High
+T0005,Meera,Customer Success,Customer onboarding,2026-07-06,2026-07-18,,In Progress,2026-12-02,Medium
+T0006,Riya,Growth,Customer onboarding,2026-08-05,2026-08-12,2026-08-14,Completed,2026-08-14,High
+T0007,Sara,Product,Vendor setup,2026-07-18,2026-08-01,2026-07-26,Completed,2026-07-26,High
+T0008,Dev,Product,Support workflow,2026-08-16,2026-08-25,2026-08-30,Completed,2026-08-30,High
+T0009,Sara,Product,Product release,2027-01-10,2027-01-16,2027-01-22,Completed,2027-01-22,Low
+T0010,Ananya,Customer Success,Product release,2026-12-12,2026-12-15,2026-12-14,Completed,2026-12-14,Low
+T0011,Aarav,Operations,Support workflow,2026-12-11,2026-12-26,2026-12-28,Completed,2026-12-28,Low
+T0012,Dev,Product,Vendor setup,2026-06-27,2026-06-29,,Not Started,2026-08-23,High
+T0013,Ishaan,Growth,Support workflow,2026-07-10,2026-07-25,2026-07-28,Completed,2026-07-28,High
+T0014,Ananya,Operations,Vendor setup,2026-10-02,2026-10-19,,Not Started,2026-10-25,Medium
+T0015,Dev,Customer Success,Finance operations,2026-11-16,2026-11-25,,In Progress,2026-11-27,Medium
+T0016,Meera,Operations,Product release,2026-10-29,2026-11-08,2026-11-19,Completed,2026-11-03,Low
+T0017,Dev,Operations,Support workflow,2026-12-07,2026-12-16,,Blocked,2026-12-07,High
+T0018,Ananya,Growth,Campaign launch,2026-12-04,2026-12-14,,Blocked,2026-12-10,High
+T0019,Meera,Product,Support workflow,2026-07-09,2026-07-14,2026-07-17,Completed,2026-07-17,Low
+T0020,Aarav,Operations,Campaign launch,2026-07-01,2026-07-18,2026-07-13,Completed,2026-07-13,High
+T0021,Ananya,Operations,Finance operations,2026-11-05,2026-11-18,2026-11-19,Completed,2026-11-19,High
+T0022,Dev,Product,Campaign launch,2026-08-09,2026-08-25,2026-08-25,Completed,2026-08-16,Medium
+T0023,Dev,Customer Success,Vendor setup,2026-07-10,2026-07-20,,Blocked,2026-07-18,High
+T0024,Meera,Product,Finance operations,2026-11-14,2026-11-25,,Not Started,2026-11-17,Low
+T0025,Ishaan,Customer Success,Campaign launch,2026-08-20,2026-08-31,2026-09-05,Completed,2026-09-05,Medium
+T0026,Riya,Customer Success,Campaign launch,2026-09-21,2026-10-03,2026-10-03,Completed,2026-10-03,Low
+T0027,Dev,Growth,Product release,2026-12-01,2026-12-03,,Blocked,2026-12-12,Medium
+T0028,Riya,Growth,Finance operations,2026-08-01,2026-08-06,2026-08-04,Completed,2026-08-04,High
+T0029,Ananya,Customer Success,Campaign launch,2026-12-12,2026-12-23,,In Progress,2026-12-13,Low
+T0030,Riya,Growth,Vendor setup,2026-08-15,2026-08-22,2026-08-22,Completed,2026-08-22,High
+T0031,Dev,Customer Success,Customer onboarding,2026-07-02,2026-07-15,,In Progress,2026-08-07,High
+T0032,Dev,Customer Success,Finance operations,2026-12-11,2026-12-14,2026-12-14,Completed,2026-12-13,Medium
+T0033,Sara,Product,Customer onboarding,2026-07-26,2026-07-28,,In Progress,2026-08-19,High
+T0034,Ananya,Customer Success,Finance operations,2026-10-03,2026-10-11,2026-10-16,Completed,2026-10-16,Low
+T0035,Dev,Product,Customer onboarding,2026-10-09,2026-10-18,,In Progress,2026-11-22,Low
+T0036,Riya,Growth,Support workflow,2026-11-03,2026-11-19,2026-11-30,Completed,2026-11-26,Low
+T0037,Aarav,Growth,Vendor setup,2026-07-14,2026-07-30,2026-08-09,Completed,2026-08-09,Low
+T0038,Ananya,Product,Campaign launch,2026-10-12,2026-10-25,2026-10-28,Completed,2026-10-28,Low
+T0039,Ananya,Product,Campaign launch,2026-08-26,2026-09-08,2026-09-09,Completed,2026-09-09,High
+T0040,Meera,Operations,Support workflow,2026-10-20,2026-10-28,,In Progress,2026-11-01,Low
+T0041,Dev,Operations,Support workflow,2026-09-25,2026-10-03,2026-10-08,Completed,2026-10-08,Medium
+T0042,Meera,Growth,Support workflow,2026-11-20,2026-11-28,2026-12-01,Completed,2026-12-01,High
+T0043,Kabir,Customer Success,Customer onboarding,2026-10-30,2026-11-02,2026-11-06,Completed,2026-11-06,Low
+T0044,Ishaan,Operations,Campaign launch,2026-08-01,2026-08-18,,Blocked,2026-09-11,Medium
+T0045,Ananya,Customer Success,Support workflow,2026-07-06,2026-07-12,2026-07-13,Completed,2026-07-13,High
+T0046,Sara,Customer Success,Product release,2026-08-17,2026-08-23,,In Progress,2026-10-02,High
+T0047,Ananya,Product,Customer onboarding,2026-08-13,2026-08-27,,Blocked,2026-09-29,Low
+T0048,Sara,Customer Success,Support workflow,2026-09-02,2026-09-15,,In Progress,2026-11-13,High
+T0049,Ishaan,Growth,Product release,2026-06-29,2026-07-13,2026-07-11,Completed,2026-07-11,Low
+T0050,Aarav,Operations,Support workflow,2026-12-04,2026-12-17,2026-12-17,Completed,2026-12-04,Low
+T0051,Ananya,Operations,Customer onboarding,2026-09-17,2026-10-03,2026-10-07,Completed,2026-10-07,Medium
+T0052,Meera,Customer Success,Product release,2026-10-02,2026-10-17,2026-10-18,Completed,2026-10-18,Low
+T0053,Ananya,Customer Success,Campaign launch,2026-11-21,2026-12-08,2026-12-08,Completed,2026-12-08,High
+T0054,Ananya,Growth,Support workflow,2026-08-26,2026-08-30,2026-08-31,Completed,2026-08-31,Medium
+T0055,Ananya,Growth,Customer onboarding,2026-10-27,2026-11-01,2026-11-09,Completed,2026-11-07,Low
+T0056,Ananya,Product,Campaign launch,2026-10-11,2026-10-14,2026-10-12,Completed,2026-10-12,Low
+T0057,Ishaan,Customer Success,Vendor setup,2026-11-21,2026-11-24,2026-11-26,Completed,2026-11-24,High
+T0058,Riya,Product,Campaign launch,2026-10-23,2026-11-06,2026-11-06,Completed,2026-11-06,Low
+T0059,Meera,Operations,Customer onboarding,2026-10-06,2026-10-12,,Not Started,2026-12-09,High
+T0060,Ishaan,Operations,Campaign launch,2026-11-27,2026-12-01,2026-12-06,Completed,2026-12-02,Medium
